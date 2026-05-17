@@ -209,7 +209,7 @@ public class ChatGui extends javax.swing.JFrame {
         } else {
             // Trường hợp 2: Đang ở chế độ Chat Riêng (Private) 
             // Đóng gói dữ liệu theo chuẩn giao thức: PRIVATE//TênNgườiNhận//Nội dung văn bản
-            out.println("PRIVATE//" + targetUser + "//" + content);
+            out.println("PRIVATE// " + targetUser + " // " + content);
             jTextArea1.append("Bạn gửi riêng tới [" + targetUser + "]: " + content + "\n");
         }
         

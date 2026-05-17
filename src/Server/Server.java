@@ -50,7 +50,7 @@ public class Server {
             }
         }
     }
-
+    
     // gửi riêng
     public synchronized void sendPrivateMessage(String sender,String receiver, String message) {
         ClientHandler targetClient =clientHandlers.get(receiver);
@@ -64,3 +64,6 @@ public class Server {
         }
     }
 }
+
+
+//hádasdasd
